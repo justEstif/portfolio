@@ -37,23 +37,26 @@ export interface Certification {
 
 export const experiences: WorkExperience[] = [
   {
-    jobTitle: "Software Engineer · AI Champion",
+    jobTitle: "Software Engineer · Spectrum (Charter)",
     companyName: "Red Ventures",
     companyUrl: "https://www.redventures.com",
     employmentType: "Full-time",
-    location: "Charlotte, NC",
+    location: "Fort Mill, SC",
     startDate: "Jun 2024",
     currentlyWorking: true,
     description:
-      "Shipped production features across Express/NestJS backend, Next.js frontend, and cart systems. Commanded 2 SEV1/SEV2 incidents as incident lead, restoring service in under 45 minutes each. Led end-to-end implementation of an AI chat platform attributed with driving 100s of additional monthly orders. Served as engineering AI Champion — prototyped Jira-to-Cursor/Codex automation, built a ticket quality review assistant, and delivered 5+ org-wide presentations on AI-assisted development.",
+      "Own Spectrum's agent software factory on Red Ventures' internal agent platform — ticket-to-reviewed-PR build agent, Slack team assistant, and specialist agents for SRE, experiments, accessibility, and PR review (authored 350 of the repo's 362 merged PRs). Led architecture and launch readiness for a greenfield Next.js internet-order/SEM platform, certified the revenue flow with k6 capacity testing at 18K visits/hour, stood up OIDC-secured GitHub Actions deploys to ECS/Fargate across three environments from scratch, and established launch observability (New Relic APM, Rootly, alerts, on-call, runbooks) — all with zero agent-authored reverts since rollout.",
     skillsUsed: [
       "TypeScript",
-      "React",
       "Next.js",
-      "NestJS",
-      "Express.js",
-      "Node.js",
+      "React",
+      "Go",
+      "AWS (ECS/Fargate)",
+      "Terraform",
+      "GitHub Actions",
+      "k6",
       "New Relic",
+      "Claude/Codex Agents",
     ],
     industry: "Media & Commerce",
     featured: true,

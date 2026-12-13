@@ -19,10 +19,12 @@
       <h1 class="text-3xl md:text-4xl font-bold tracking-tight">
         ESTIFANOS BEYENE
       </h1>
-      <p class="text-lg text-secondary font-medium">Full Stack Developer</p>
+      <p class="text-lg text-secondary font-medium">
+        Software Engineer — Product & Platform
+      </p>
       <p class="text-base-content/80 leading-relaxed">
-        2+ years shipping production systems at enterprise scale —
-        TypeScript/React, Go, Node.js.
+        Building backend product and platform systems for large-scale e-commerce
+        — TypeScript, Go, React/Next.js on AWS.
       </p>
     </div>
   </section>
