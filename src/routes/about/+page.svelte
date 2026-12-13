@@ -21,10 +21,12 @@
   <div class="border border-base-content/20 border-dashed p-6 space-y-4">
     <h1 class="text-2xl font-bold text-primary">Estifanos Beyene</h1>
     <p class="text-base-content/80 leading-relaxed">
-      Full-stack software engineer with 2+ years shipping production systems at
-      enterprise scale — TypeScript/React, Go, and Node.js. Currently at Red
-      Ventures, where I've led incident response, driven AI-powered platform
-      features, and served as an embedded AI Champion.
+      Software engineer at Red Ventures building backend product and platform
+      systems for large-scale e-commerce — launched a greenfield Next.js order
+      platform with k6-certified capacity at 18K visits/hour on
+      AWS/Terraform/OIDC infrastructure built from scratch. Leads AI-assisted
+      delivery: daily judge-agent evals, regression-blocking release gates, and
+      mandatory human review that make agent-authored code safe to ship.
     </p>
     <p class="text-base-content/80 leading-relaxed">
       I'm drawn to clean architecture, type safety, and systems that are both
@@ -51,7 +53,8 @@
       <p>
         <span class="text-accent">"focus"</span><span
           class="text-base-content/60">:</span
-        > <span class="text-success">"full stack web development"</span>,
+        >
+        <span class="text-success">"product &amp; platform engineering"</span>,
       </p>
       <p>
         <span class="text-accent">"languages"</span><span
